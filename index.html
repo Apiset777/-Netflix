@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf7ff">
+  <title>Blue Cloud | จัดการบัญชี</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Blue Cloud หน้าแรก">
+        <span class="brand-icon" aria-hidden="true">☁</span>
+        <span>blue cloud<small>ACCOUNT MANAGER</small></span>
+      </a>
+      <span class="top-note"><span class="sparkle">✦</span> พื้นที่เล็ก ๆ สำหรับบัญชีของคุณ</span>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span>✦</span> YOUR LITTLE ACCOUNT SPACE</span>
+        <h1>จัดการบัญชี<br><span>ให้เป็นเรื่องง่าย</span> <span class="heading-star">✳</span></h1>
+        <p>เก็บทุกอีเมลและช่องไว้ในที่เดียว เช็กสถานะและวันหมดอายุได้แบบสบายใจ</p>
+        <button class="button primary" id="add-account" type="button"><span>＋</span> เพิ่มอีเมลใหม่</button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="art-star star-one">✦</span><span class="art-star star-two">✧</span>
+        <div class="cloud cloud-back"></div>
+        <div class="mascot"><div class="ear left"></div><div class="ear right"></div><div class="face"><i></i><i></i><b>ᴗ</b><em class="blush blush-left"></em><em class="blush blush-right"></em></div></div>
+        <div class="cloud cloud-front"></div>
+        <span class="art-caption">a little space for you ♡</span>
+      </div>
+    </section>
+
+    <section class="overview" aria-label="ภาพรวมบัญชี">
+      <div class="section-heading"><div><span class="section-kicker">YOUR OVERVIEW</span><h2>ภาพรวมของฉัน <span>✦</span></h2></div><span class="timezone">◷ เวลาไทย (GMT+7)</span></div>
+      <div class="stats">
+        <div class="stat"><span class="stat-icon">✉</span><div><strong id="account-count">0</strong><small>อีเมลทั้งหมด</small></div></div>
+        <div class="stat"><span class="stat-icon">▦</span><div><strong id="slot-count">0</strong><small>ช่องทั้งหมด</small></div></div>
+        <div class="stat"><span class="stat-icon active-icon">♡</span><div><strong id="active-count">0</strong><small>กำลังใช้งาน</small></div></div>
+        <div class="stat"><span class="stat-icon expired-icon">!</span><div><strong id="expired-count">0</strong><small>หมดอายุแล้ว</small></div></div>
+      </div>
+    </section>
+
+    <section class="accounts-section">
+      <div class="section-heading accounts-heading">
+        <div><span class="section-kicker">ALL YOUR ACCOUNTS</span><h2>อีเมลและช่องของฉัน <span>✦</span></h2><p>จัดการทุกบัญชีได้จากตรงนี้เลย</p></div>
+        <button class="button secondary" id="add-account-secondary" type="button">＋ เพิ่มอีเมล</button>
+      </div>
+      <div id="accounts"></div>
+      <div class="empty-state" id="empty-state">
+        <div class="empty-cloud">☁ <span>♡</span></div>
+        <h3>ยังไม่มีอีเมลในพื้นที่นี้</h3>
+        <p>เริ่มต้นเพิ่มอีเมลแรก แล้วจัดการช่องของคุณได้เลย</p>
+        <button class="button primary" id="add-account-empty" type="button">＋ เพิ่มอีเมลแรก</button>
+      </div>
+    </section>
+    <footer><span>☁ blue cloud <span class="footer-heart">♡</span></span><span>ข้อมูลเก็บไว้ในเบราว์เซอร์บนอุปกรณ์นี้เท่านั้น</span></footer>
+  </main>
+
+  <dialog id="account-dialog">
+    <form id="account-form">
+      <div class="dialog-heading"><div><span class="section-kicker">ACCOUNT DETAILS</span><h2 id="account-dialog-title">เพิ่มอีเมลใหม่</h2></div><button class="close" type="button" data-close aria-label="ปิด">×</button></div>
+      <label>อีเมล <input name="email" type="email" required placeholder="example@email.com" autocomplete="off"></label>
+      <label>รหัสผ่านอีเมล <input name="password" type="text" placeholder="ใส่รหัสผ่านอีเมล" autocomplete="off"></label>
+      <p class="form-note">รหัสผ่านจะถูกเก็บแบบไม่เข้ารหัสในเบราว์เซอร์นี้ โปรดใช้อุปกรณ์ส่วนตัว</p>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close>ยกเลิก</button><button class="button primary" type="submit">บันทึกอีเมล</button></div>
+    </form>
+  </dialog>
+
+  <dialog id="slot-dialog">
+    <form id="slot-form">
+      <div class="dialog-heading"><div><span class="section-kicker">PROFILE DETAILS</span><h2 id="slot-dialog-title">เพิ่มช่องใหม่</h2></div><button class="close" type="button" data-close aria-label="ปิด">×</button></div>
+      <label>ชื่อช่อง <input name="name" required maxlength="100" placeholder="เช่น ช่องที่ 1"></label>
+      <label>รหัสผ่านช่อง <input name="password" type="text" placeholder="ใส่รหัสผ่านช่อง" autocomplete="off"></label>
+      <label>ระยะเวลาการใช้งาน (วัน) <input name="duration" type="number" min="1" max="3650" required value="30"></label>
+      <label class="checkbox-label"><input name="occupied" type="checkbox"> ช่องนี้กำลังใช้งาน</label>
+      <label>วันและเวลาหมดอายุ <span class="label-hint">เวลาไทย (GMT+7)</span><input name="expiresAt" type="datetime-local"></label>
+      <p class="form-note">เมื่อเปลี่ยนจากช่องว่างเป็นใช้งาน ระบบจะตั้งวันหมดอายุใหม่ตามจำนวนวันด้านบน สามารถแก้ไขวันเวลาได้</p>
+      <div class="dialog-actions"><button class="button secondary" type="button" data-close>ยกเลิก</button><button class="button primary" type="submit">บันทึกช่อง</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

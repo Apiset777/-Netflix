@@ -1,0 +1,52 @@
+:root{font-family:"Kanit","DM Sans",sans-serif;color:#26436c;background:#f7fbff;font-synthesis:none}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(180deg,#f5fbff 0,#fff 70%)}
+button,input{font:inherit}
+button{cursor:pointer}
+.shell{max-width:1180px;margin:auto;padding:0 40px}
+.topbar{height:92px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;color:#4078b1;text-decoration:none;font-family:"DM Sans",sans-serif;font-size:19px;font-weight:700;line-height:1}
+.brand small{display:block;font-size:8px;letter-spacing:2px;margin-top:6px;color:#9ab7cf}
+.brand-icon{font-size:35px;color:#80bbe4}
+.top-note{font-size:12px;color:#97aec3}.sparkle{color:#7cbbe4;margin-right:8px}
+.hero{min-height:320px;border:1px solid #d6ecfa;border-radius:26px;background:linear-gradient(110deg,#edf8ff,#dcf0ff);display:flex;overflow:hidden;position:relative}
+.hero-copy{padding:53px 8%;z-index:1;flex:1}
+.eyebrow,.section-kicker{font:700 10px "DM Sans",sans-serif;letter-spacing:1.7px;color:#8ab4d4}.eyebrow span{color:#58a3d8}
+h1{font-size:38px;line-height:1.3;margin:15px 0 10px;font-weight:600;letter-spacing:-.7px}
+h1 span{color:#64aadd}.heading-star{font-size:20px;vertical-align:top}
+.hero p,.accounts-heading p{color:#89a3b8;font-size:14px;font-weight:300;margin:0 0 22px}
+.button{border:0;border-radius:11px;padding:11px 19px;font-size:13px;font-weight:500;transition:transform .15s,background .15s}
+.button:hover{transform:translateY(-1px)}.button:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #a5d7f7;outline-offset:2px}
+.primary{background:#589ed3;color:white;box-shadow:0 5px 12px #80bce04a}.primary:hover{background:#438fc8}
+.primary span{font-size:18px;vertical-align:-1px;margin-right:4px}
+.secondary{background:white;color:#6b9dc2;border:1px solid #d5eaf7}.secondary:hover{background:#f1faff}
+.hero-art{position:relative;width:42%;min-width:300px;overflow:hidden}
+.art-star{position:absolute;color:#a8d7f3;font-size:26px}.star-one{top:45px;left:60px}.star-two{top:100px;right:60px}
+.mascot{position:absolute;width:168px;height:150px;left:50%;top:70px;transform:translateX(-50%);z-index:2}
+.ear{position:absolute;width:56px;height:100px;background:#fff;border:2px solid #b8dff5;top:-25px;border-radius:60% 60% 40% 40%}
+.ear.left{left:10px;transform:rotate(-30deg)}.ear.right{right:10px;transform:rotate(30deg)}
+.face{position:absolute;inset:30px 0 0;background:#fff;border:2px solid #b8dff5;border-radius:48%;box-shadow:0 10px 24px #8bc6e833}
+.face i{position:absolute;width:8px;height:11px;border-radius:50%;background:#6094ba;top:48px}.face i:first-child{left:48px}.face i:nth-child(2){right:48px}
+.face b{position:absolute;top:48px;left:75px;color:#6094ba;font-size:16px}.blush{position:absolute;width:18px;height:8px;background:#ffdde7;border-radius:50%;top:66px}.blush-left{left:29px}.blush-right{right:29px}
+.cloud{position:absolute;background:#fff;border-radius:50%;opacity:.8}.cloud-back{width:240px;height:80px;top:150px;left:50%;transform:translateX(-50%);box-shadow:-60px 25px 0 -12px #fff,60px 20px 0 -10px #fff}
+.cloud-front{width:300px;height:55px;top:215px;left:50%;transform:translateX(-50%);z-index:3;opacity:.85}
+.art-caption{position:absolute;bottom:32px;left:0;right:0;text-align:center;color:#8ab9d8;font:italic 11px "DM Sans",sans-serif;z-index:4}
+.overview{margin-top:42px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+h2{font-size:21px;margin:6px 0 0;font-weight:600}h2 span{color:#8bc9ec;font-size:14px}.timezone{font-size:12px;color:#94adc1;background:#eff8fd;padding:7px 12px;border-radius:20px;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.stat{display:flex;align-items:center;gap:14px;background:white;border:1px solid #e8f2f8;border-radius:16px;padding:20px;box-shadow:0 5px 22px #789fbb0a}
+.stat-icon{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:13px;background:#edf8ff;color:#7eb9df;font-size:20px}.active-icon{background:#e8f5ff;color:#53a4df}.expired-icon{background:#fff1f2;color:#ee9b9f}
+.stat strong{display:block;font:700 21px "DM Sans",sans-serif;color:#456a8d}.stat small{display:block;color:#9cafbd;font-size:11px;margin-top:4px}
+.accounts-section{margin-top:45px}.accounts-heading p{margin:5px 0 0;font-size:12px}
+.empty-state{text-align:center;border:1px dashed #cfe7f6;background:#fbfdff;border-radius:20px;padding:42px 20px 46px}.empty-cloud{position:relative;color:#d9effc;font-size:62px;line-height:1}.empty-cloud span{position:absolute;font-size:18px;color:#92c9e8;top:24px;left:50%;transform:translateX(-50%)}
+.empty-state h3{font-size:16px;margin:13px 0 4px;font-weight:500}.empty-state p{font-size:12px;color:#a2b6c5;margin:0 0 20px}
+.account-card{background:white;border:1px solid #e1eff8;border-radius:18px;margin-bottom:16px;box-shadow:0 5px 22px #789fbb0d;overflow:hidden}
+.account-header{display:flex;align-items:center;gap:13px;padding:19px 22px;border-bottom:1px solid #edf5fa}.account-header .stat-icon{font-size:19px}.account-info{min-width:0;flex:1}.account-info h3{font:700 15px "DM Sans",sans-serif;overflow-wrap:anywhere;margin:0}.account-info p{font-size:12px;color:#9aafbe;margin:5px 0 0;overflow-wrap:anywhere}.actions{display:flex;flex-wrap:wrap;gap:7px}
+.text-button{border:0;background:#f2f9fd;color:#76a9cb;border-radius:8px;padding:7px 10px;font-size:12px}.text-button:hover{background:#e2f3fd}.text-button.danger{color:#df9399;background:#fff4f5}
+.slots{padding:14px 22px 20px;display:grid;gap:10px}.slot{border:1px solid #e8f0f5;background:#fbfdff;border-radius:12px;padding:13px 15px;display:flex;align-items:center;gap:14px}.slot.active{background:#edf8ff;border-color:#cce9fa}.slot.expired{background:#fff3f3;border-color:#f6d5d7}
+.slot-info{min-width:0;flex:1}.slot-name{font-size:14px;font-weight:500;overflow-wrap:anywhere}.slot-meta{font-size:11px;color:#94a9b8;margin-top:3px;overflow-wrap:anywhere}.badge{display:inline-block;border-radius:20px;background:#eef3f6;color:#9aadb9;font-size:10px;padding:3px 9px;margin-left:7px;vertical-align:2px}.active .badge{background:#d6efff;color:#5a9fce}.expired .badge{background:#ffe0e1;color:#d9777d}
+.no-slots{font-size:12px;color:#a1b5c3;text-align:center;padding:12px}
+footer{display:flex;justify-content:space-between;gap:12px;color:#b1c6d4;font-size:11px;padding:40px 0 26px}footer>span:first-child{font:700 13px "DM Sans",sans-serif}.footer-heart{color:#99c9e7}
+dialog{border:0;border-radius:20px;padding:0;width:min(470px,calc(100% - 32px));color:#26436c;box-shadow:0 20px 70px #315d7f33}dialog::backdrop{background:#33566a66}dialog form{padding:26px}.dialog-heading{display:flex;justify-content:space-between;align-items:start;margin-bottom:22px}.close{border:0;background:#f1f8fc;color:#90b3ca;width:32px;height:32px;border-radius:10px;font-size:22px;line-height:1}
+label{display:block;font-size:13px;margin:14px 0 0;color:#5c7e98}input:not([type=checkbox]){display:block;width:100%;margin-top:6px;border:1px solid #dcecf6;border-radius:10px;background:#fbfdff;padding:10px 12px;color:#315574}input::placeholder{color:#b4c9d6}.checkbox-label{display:flex;gap:8px;align-items:center}.checkbox-label input{accent-color:#589ed3}.label-hint{font-size:11px;color:#9eb8ca}.form-note{font-size:11px;color:#9aafbe;line-height:1.6}.dialog-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}
+@media(max-width:700px){.shell{padding:0 20px}.topbar{height:75px}.top-note{display:none}.hero{min-height:0}.hero-copy{padding:35px 25px 38px}.hero-art{position:absolute;right:-80px;bottom:-45px;width:230px;min-width:0;opacity:.35;pointer-events:none}.hero-copy p{max-width:270px}h1{font-size:30px}.stats{grid-template-columns:repeat(2,1fr)}.stat{padding:15px}.account-header,.slot{align-items:flex-start;flex-wrap:wrap}.account-header .actions,.slot .actions{width:100%}.timezone{font-size:10px}.section-heading h2{font-size:19px}footer{flex-direction:column}}
+@media(max-width:380px){.accounts-heading{align-items:flex-start;flex-direction:column}.stat{gap:8px}.stat-icon{width:36px;height:36px}}
